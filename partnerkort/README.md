@@ -40,8 +40,11 @@ Hvert kort viser ISV'en og ISV'ens land som en ISO-landekode på to bogstaver (f
 | 18 | BI & rapportering | `index.html#bi` | TARGIT, Jet Reports, Datawareness BI Endpoints, navida BC 2 Fabric; reference: Power BI-apps i BC |
 | 19 | Stamdata & kreditinfo | `index.html#stamdata` | Proff Pro, KUMAVISION Credit-Check (Creditsafe), Telos Team D&B Integration, Allianz Trade for BC |
 | 20 | Udlejning & rental | `index.html#udlejning` | Abakion Rental Management, EQM 365 Rental, ODT Rentals, Suite Engine RPM, Essential Rental |
+| 24 | Kreditorbilag – varelinjer & varematch | `index.html#kreditorlinjer` | Continia Document Capture, ExFlow AP, Medius Spend Management, Compello PROCESS; reference: E-Documents + Copilot-match |
+| 25 | Varedata – kilder og berigelse | `index.html#varedata` | Macali Icecat, Icecat (API), Verified by GS1 & GDSN, Branchekataloget, NOBB, RSK-databasen, Rakennustieto, Abakion Master Data Management |
+| 26 | ESG-data til grønt regnskab | `index.html#esgdata` | Rejoose Connector, Climatiq, International EPD System, ECO Portal, NOBB Miljødata, Klimakompasset; reference: BC Sustainability |
 
-Serierne er grupperet i menuen: Drift & lager (01, 04, 06, 10), Økonomi (02, 03, 05, 07, 08, 16), Salg & kanaler (09), Interface & UX (11–15), Projekt & service (17, 20) og Data & indsigt (18, 19). En serie har feltet `group`, som styrer grupperingen.
+Serierne er grupperet i menuen: Drift & lager (01, 04, 06, 10), Økonomi (02, 03, 05, 07, 08, 16, 24), Salg & kanaler (09), Interface & UX (11–15), Projekt & service (17, 20) og Data & indsigt (18, 19, 25, 26). En serie har feltet `group`, som styrer grupperingen.
 
 ## Scorer
 
@@ -68,3 +71,10 @@ Citater må kun bruges med eksplicit tilladelse fra eksperten.
 - Fem nye kort fra AppSource-research: IT.integro, IDYN Direct Banking, BankLink, 365 business Banking og Yavrio. Basisscorerne bygger kun på offentligt materiale og er et startpunkt.
 - Betalingsmodtagelse (PSP, kort, direct debit, fx PSP Connect, Adyen, GoCardless og Stripe) er ikke med. Det er en kandidat til en senere serie.
 - ISV-land er verificeret via ISV'ernes egne hjemmesider: Cost Control Software (Carmel, Indiana, US) og AppLibra srl (Thiene, Italien, IT).
+
+## Serie 24–26 (dec. 2026)
+
+- Bygget ud fra et kundeproblem: kreditorbilag med for lidt linjeinformation (varenummer, enhed, GTIN) og uden ESG-data til det grønne regnskab.
+- Numrene 21–23 er brugt i separate forhåndsvisninger (telemetri m.fl.) og er derfor sprunget over her.
+- Serie 25 og 26 indeholder også datakilder med API, der ikke er BC-apps. Kategorien *Vej ind i BC* viser, om der skal bygges en integration.
+- Basisscorerne bygger kun på offentligt materiale (AppSource, leverandørernes dokumentation) pr. 1. december 2026.
