@@ -762,60 +762,6 @@
          up:'Enkel og hurtig at komme i gang med.', dn:'Ingen service; tynd dokumentation.'}
       ]
     },
- 'noter': {
-      no:'21', group:'Interface & UX', short:'Noter & kommentarer', title:'Serie 21: Noter & kommentarer',
-      lead:'Standard BC har noter og links i en faktaboks og bemærkningslinjer på bilag, men ren tekst og ingen advarsel, når en kunde eller vare tages i brug. Apps i serien gør noterne rigere, mere synlige eller lader dem følge bilaget hele vejen.',
-      cats:[
-        ['rig','Rig tekst','Overskrifter, tjeklister, formatering.'],
-        ['pop','Advarsel ved brug','Noten springer frem, når kunde, kreditor eller vare vælges.'],
-        ['flo','Følger bilaget','Fra tilbud til ordre, faktura og bogførte bilag.'],
-        ['sam','Samarbejde','Nævn kolleger, opgaver og notifikationer.'],
-        ['std','Tæt på standard','Bygger på BC’s egne noter og bemærkninger.'],
-        ['dk','Dansk dækning','Dansk sprog og tilgængelig i Danmark.']
-      ],
-      cards:[
-        {id:'std21', ref:true, name:'Standard BC', vendor:'Microsoft', isv:'Microsoft', cc:'US', tags:['Indbygget','Noter & links'],
-         desc:'Noter og links i faktaboksen på kort og bilag, samt bemærkningslinjer på salgs- og købsbilag; en note kan sendes som notifikation til en bruger.',
-         s:{rig:2,pop:1,flo:3,sam:4,std:10,dk:7},
-         up:'Ingen licens; findes på alle sider.', dn:'Ren tekst, og ingen advarsel når posten bruges.'},
-        {id:'mgn', name:'Magic Notes', vendor:'Hougaard', isv:'Hougaard', cc:'CA', tags:['AppSource','Rig tekst'],
-         desc:'Rige noter i en faktaboks på over 140 sider: overskrifter, tjeklister og markdown, @-nævn af kolleger og #-links til poster. Noter på et tilbud følger med til ordre, faktura, leverance og poster.',
-         s:{rig:10,pop:5,flo:9,sam:9,std:8,dk:7},
-         up:'Noter som et rigtigt dokument, der følger handlen.', dn:'Ny app; USD 199 pr. tenant om året.'},
-        {id:'clc', name:'Clever Comments', vendor:'Clever Dynamics · Tecman', isv:'Tecman', cc:'GB', tags:['AppSource','Pop-up'],
-         desc:'Formaterbare bemærkninger på salgsordrer, følgesedler og plukbilag; pop-up på kunden, interne og eksterne bemærkninger, regler pr. kunde eller bilagstype og udløbsdato.',
-         s:{rig:7,pop:8,flo:8,sam:3,std:8,dk:3},
-         up:'Regler styrer, hvor bemærkningen vises.', dn:'Kun engelsk.'},
-        {id:'pun', name:'Pop-Up Notes', vendor:'Cost Control Software', isv:'Cost Control Software', cc:'US', tags:['AppSource','Advarsel'],
-         desc:'Noter vises automatisk som pop-up under indtastning, når kunde, kreditor, vare eller serviceartikel bruges; vedligeholdes ét sted for alle brugere.',
-         s:{rig:2,pop:9,flo:2,sam:3,std:8,dk:7},
-         up:'Enkel advarsel, der ikke kan overses; dansk oversættelse.', dn:'USD 4 pr. bruger pr. måned; kun advarsler.'},
-        {id:'idn', name:'Internal Notes', vendor:'iDynamics', isv:'iDynamics', cc:'', tags:['AppSource','Gratis'],
-         desc:'Interne noter på kunder og kreditorer vises som stablede notifikationer, når posten vælges på et salgs- eller købsbilag, og bliver stående til de lukkes.',
-         s:{rig:2,pop:8,flo:2,sam:2,std:9,dk:3},
-         up:'Gratis og ikke-blokerende.', dn:'Kun kunder og kreditorer; ingen dansk.'},
-        {id:'cvc', name:'Convenient Comments', vendor:'Apportunix', isv:'Apportunix (WSB Solutions)', cc:'NL', tags:['AppSource','Bemærkninger'],
-         desc:'Editor til lange bemærkninger, faktabokse med hoved- og linjebemærkninger på salgsordrer og særlige bemærkninger, der giver besked, når en vare, kunde eller kreditor bruges.',
-         s:{rig:4,pop:7,flo:5,sam:3,std:9,dk:3},
-         up:'Gør BC’s egne bemærkninger til at arbejde med.', dn:'Ingen formateret tekst.'},
-        {id:'ezc', name:'Easy Comments', vendor:'Rand Group', isv:'Rand Group', cc:'US', tags:['AppSource','Revisionsspor'],
-         desc:'Noter på kunder, kreditorer, varer og transaktioner, som følger salgs- og købsordrer til bogførte bilag; revisionsspor, søgning og filtrering.',
-         s:{rig:3,pop:2,flo:8,sam:3,std:8,dk:2},
-         up:'Sporbarhed fra ordre til bogført bilag.', dn:'Kun engelsk; ingen advarsel.'}
-      ]
-    },
-    'indsaet': {
-      no:'22', group:'Interface & UX', short:'Indsæt & hurtig indtastning', title:'Serie 22: Indsæt & hurtig indtastning',
-      lead:'Data kommer fra Excel, e-mails og websider og skal ind på kladder og bilag. Standard BC kan indsætte flere rækker, men kun med præcis samme kolonner. Serien ser på at indsætte direkte fra udklipsholderen; filimport ligger i serie 15.',
-      cats:[
-        ['clip','Fra udklipsholder','Kopiér og indsæt uden at gemme en fil.'],
-        ['map','Kolonne-mapping','Kolonner matches til felter og huskes.'],
-        ['val','Validering','Alt eller intet, og fejl der peger på rækken.'],
-        ['bre','Bredde','Hvor mange kladder, bilag og stamdata den virker på.'],
-        ['ai','AI-tolkning','Forstår ustruktureret tekst og PDF.'],
-        ['std','Tæt på standard','Ender som almindelige linjer, der skal gennemses og bogføres.']
-      ]
-    },
     'kreditorlinjer': {
       no:'24', group:'Økonomi', short:'Kreditorlinjer & varematch', title:'Serie 24: Kreditorbilag – varelinjer & varematch',
       lead:'Kreditorfakturaen kommer ind, men linjerne mangler jeres varenummer, har kreditorens eget nummer, en anden enhed eller kun en tekst. Så ender linjen på en finanskonto i stedet for på varen. Ofte mangler også CO2e og andre ESG-data, så indkøbet ikke kan bruges i det grønne regnskab (se serie 26). Serien ser på, hvor godt løsningerne oversætter linjerne til jeres varer. Fokus er europæiske og nordiske leverandører.',
@@ -940,14 +886,68 @@
          desc:'Gratis webbaseret CO2-beregner fra Erhvervsstyrelsen og Energistyrelsen til scope 1, 2 og 3, med mange emissionsfaktorer. Login med MitID.',
          s:{vare:2,spend:7,api:1,nord:10,bc:2,rev:6},
          up:'Gratis, dansk og kendt af revisorer og DI’s Klimaklar.', dn:'Intet API; tal fra BC skal tastes eller indlæses manuelt.'}
-   ,
+      ]
+    },
+    'noter': {
+      no:'21', group:'Interface & UX', short:'Noter & kommentarer', title:'Serie 21: Noter & kommentarer',
+      lead:'Standard BC har noter og links i en faktaboks og bemærkningslinjer på bilag, men ren tekst og ingen advarsel, når en kunde eller vare tages i brug. Apps i serien gør noterne rigere, mere synlige eller lader dem følge bilaget hele vejen.',
+      cats:[
+        ['rig','Rig tekst','Overskrifter, tjeklister, formatering.'],
+        ['pop','Advarsel ved brug','Noten springer frem, når kunde, kreditor eller vare vælges.'],
+        ['flo','Følger bilaget','Fra tilbud til ordre, faktura og bogførte bilag.'],
+        ['sam','Samarbejde','Nævn kolleger, opgaver og notifikationer.'],
+        ['std','Tæt på standard','Bygger på BC’s egne noter og bemærkninger.'],
+        ['dk','Dansk dækning','Dansk sprog og tilgængelig i Danmark.']
+      ],
+      cards:[
+        {id:'std21', ref:true, name:'Standard BC', vendor:'Microsoft', isv:'Microsoft', cc:'US', tags:['Indbygget','Noter & links'],
+         desc:'Noter og links i faktaboksen på kort og bilag, samt bemærkningslinjer på salgs- og købsbilag; en note kan sendes som notifikation til en bruger.',
+         s:{rig:2,pop:1,flo:3,sam:4,std:10,dk:7},
+         up:'Ingen licens; findes på alle sider.', dn:'Ren tekst, og ingen advarsel når posten bruges.'},
+        {id:'mgn', name:'Magic Notes', vendor:'Hougaard', isv:'Hougaard', cc:'CA', tags:['AppSource','Rig tekst'],
+         desc:'Rige noter i en faktaboks på over 140 sider: overskrifter, tjeklister og markdown, @-nævn af kolleger og #-links til poster. Noter på et tilbud følger med til ordre, faktura, leverance og poster.',
+         s:{rig:10,pop:5,flo:9,sam:9,std:8,dk:7},
+         up:'Noter som et rigtigt dokument, der følger handlen.', dn:'Ny app; USD 199 pr. tenant om året.'},
+        {id:'clc', name:'Clever Comments', vendor:'Clever Dynamics · Tecman', isv:'Tecman', cc:'GB', tags:['AppSource','Pop-up'],
+         desc:'Formaterbare bemærkninger på salgsordrer, følgesedler og plukbilag; pop-up på kunden, interne og eksterne bemærkninger, regler pr. kunde eller bilagstype og udløbsdato.',
+         s:{rig:7,pop:8,flo:8,sam:3,std:8,dk:3},
+         up:'Regler styrer, hvor bemærkningen vises.', dn:'Kun engelsk.'},
+        {id:'pun', name:'Pop-Up Notes', vendor:'Cost Control Software', isv:'Cost Control Software', cc:'US', tags:['AppSource','Advarsel'],
+         desc:'Noter vises automatisk som pop-up under indtastning, når kunde, kreditor, vare eller serviceartikel bruges; vedligeholdes ét sted for alle brugere.',
+         s:{rig:2,pop:9,flo:2,sam:3,std:8,dk:7},
+         up:'Enkel advarsel, der ikke kan overses; dansk oversættelse.', dn:'USD 4 pr. bruger pr. måned; kun advarsler.'},
+        {id:'idn', name:'Internal Notes', vendor:'iDynamics', isv:'iDynamics', cc:'', tags:['AppSource','Gratis'],
+         desc:'Interne noter på kunder og kreditorer vises som stablede notifikationer, når posten vælges på et salgs- eller købsbilag, og bliver stående til de lukkes.',
+         s:{rig:2,pop:8,flo:2,sam:2,std:9,dk:3},
+         up:'Gratis og ikke-blokerende.', dn:'Kun kunder og kreditorer; ingen dansk.'},
+        {id:'cvc', name:'Convenient Comments', vendor:'Apportunix', isv:'Apportunix (WSB Solutions)', cc:'NL', tags:['AppSource','Bemærkninger'],
+         desc:'Editor til lange bemærkninger, faktabokse med hoved- og linjebemærkninger på salgsordrer og særlige bemærkninger, der giver besked, når en vare, kunde eller kreditor bruges.',
+         s:{rig:4,pop:7,flo:5,sam:3,std:9,dk:3},
+         up:'Gør BC’s egne bemærkninger til at arbejde med.', dn:'Ingen formateret tekst.'},
+        {id:'ezc', name:'Easy Comments', vendor:'Rand Group', isv:'Rand Group', cc:'US', tags:['AppSource','Revisionsspor'],
+         desc:'Noter på kunder, kreditorer, varer og transaktioner, som følger salgs- og købsordrer til bogførte bilag; revisionsspor, søgning og filtrering.',
+         s:{rig:3,pop:2,flo:8,sam:3,std:8,dk:2},
+         up:'Sporbarhed fra ordre til bogført bilag.', dn:'Kun engelsk; ingen advarsel.'}
+      ]
+    },
+    'indsaet': {
+      no:'22', group:'Interface & UX', short:'Indsæt & hurtig indtastning', title:'Serie 22: Indsæt & hurtig indtastning',
+      lead:'Data kommer fra Excel, e-mails og websider og skal ind på kladder og bilag. Standard BC kan indsætte flere rækker, men kun med præcis samme kolonner. Serien ser på at indsætte direkte fra udklipsholderen; filimport ligger i serie 15.',
+      cats:[
+        ['clip','Fra udklipsholder','Kopiér og indsæt uden at gemme en fil.'],
+        ['map','Kolonne-mapping','Kolonner matches til felter og huskes.'],
+        ['val','Validering','Alt eller intet, og fejl der peger på rækken.'],
+        ['bre','Bredde','Hvor mange kladder, bilag og stamdata den virker på.'],
+        ['ai','AI-tolkning','Forstår ustruktureret tekst og PDF.'],
+        ['std','Tæt på standard','Ender som almindelige linjer, der skal gennemses og bogføres.']
+      ],
       cards:[
         {id:'std22', ref:true, name:'Standard BC', vendor:'Microsoft', isv:'Microsoft', cc:'US', tags:['Indbygget','Copilot'],
          desc:'Flere rækker kan indsættes i en redigerbar liste, hvis kolonnerne er de samme; en ugyldig værdi stopper indsætningen. Copilot Autofill “Auto paste” (felter fra udklipsholderen) er planlagt som preview i december 2026.',
          s:{clip:6,map:1,val:4,bre:8,ai:3,std:10},
          up:'Ingen licens; virker på alle redigerbare lister.', dn:'Kolonnerne skal passe præcist.'},
         {id:'mgp', name:'Magic Paste', vendor:'Hougaard', isv:'Hougaard', cc:'CA', tags:['AppSource','Udklipsholder'],
-         desc:'Indsæt rækker fra Excel, Google Sheets, CSV, websider eller e-mail som kladdelinjer, bilagslinjer eller stamdata på over 80 sider; kolonner matches på feltnavn, og hver indsætning er én transaktion.',
+         desc:'Indsæt rækker fra Excel, Google Sheets, CSV, websider eller e-mail som kladdelinjer, bilagslinjer eller stamdata på over 80 sider; kolonner matches på felt­navn, og hver indsætning er én transaktion.',
          s:{clip:10,map:9,val:10,bre:9,ai:1,std:9},
          up:'Ét tryk fra regneark til linjer, alt eller intet.', dn:'Kun cloud fra version 28; USD 199 pr. tenant om året.'},
         {id:'igm', name:'Magic Import', vendor:'Ignite 365', isv:'Ignite 365 LLC', cc:'', tags:['AppSource','Copilot-agent'],
