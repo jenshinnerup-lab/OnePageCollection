@@ -46,7 +46,7 @@ Hvert kort viser ISV'en og ISV'ens land som en ISO-landekode på to bogstaver (f
 | 25 | Varedata – kilder og berigelse | `index.html#varedata` | Macali Icecat, Icecat (API), Verified by GS1 & GDSN, Branchekataloget, NOBB, RSK-databasen, Rakennustieto, Abakion Master Data Management |
 | 26 | ESG-data til grønt regnskab | `index.html#esgdata` | Rejoose Connector, Climatiq, International EPD System, ECO Portal, NOBB Miljødata, Klimakompasset; reference: BC Sustainability |
 
-Serierne er grupperet i menuen: Drift & lager (01, 04, 06, 10), Økonomi (02, 03, 05, 07, 08, 16, 24), Salg & kanaler (09), Interface & UX (11–15), Projekt & service (17, 20) og Data & indsigt (18, 19, 25, 26). En serie har feltet `group`, som styrer grupperingen.
+Serierne er grupperet i menuen: Drift & lager (01, 04, 06, 10), Økonomi (02, 03, 05, 07, 08, 16, 24), Salg & kanaler (09), Interface & UX (11–15, 21, 22), Projekt & service (17, 20) og Data & indsigt (18, 19, 25, 26). En serie har feltet `group`, som styrer grupperingen.
 
 ## Scorer
 
