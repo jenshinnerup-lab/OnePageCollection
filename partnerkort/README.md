@@ -40,6 +40,8 @@ Hvert kort viser ISV'en og ISV'ens land som en ISO-landekode på to bogstaver (f
 | 18 | BI & rapportering | `index.html#bi` | TARGIT, Jet Reports, Datawareness BI Endpoints, navida BC 2 Fabric; reference: Power BI-apps i BC |
 | 19 | Stamdata & kreditinfo | `index.html#stamdata` | Proff Pro, KUMAVISION Credit-Check (Creditsafe), Telos Team D&B Integration, Allianz Trade for BC |
 | 20 | Udlejning & rental | `index.html#udlejning` | Abakion Rental Management, EQM 365 Rental, ODT Rentals, Suite Engine RPM, Essential Rental |
+| 21 | Noter & kommentarer | `index.html#noter` | Hougaard Magic Notes, Clever Comments, Pop-Up Notes, iDynamics Internal Notes, Apportunix Convenient Comments, Rand Group Easy Comments |
+| 22 | Indsæt & hurtig indtastning | `index.html#indsaet` | Hougaard Magic Paste, Ignite 365 Magic Import, Theta Excel Importer; reference: Standard BC + Copilot Autofill |
 | 24 | Kreditorbilag – varelinjer & varematch | `index.html#kreditorlinjer` | Continia Document Capture, ExFlow AP, Medius Spend Management, Compello PROCESS; reference: E-Documents + Copilot-match |
 | 25 | Varedata – kilder og berigelse | `index.html#varedata` | Macali Icecat, Icecat (API), Verified by GS1 & GDSN, Branchekataloget, NOBB, RSK-databasen, Rakennustieto, Abakion Master Data Management |
 | 26 | ESG-data til grønt regnskab | `index.html#esgdata` | Rejoose Connector, Climatiq, International EPD System, ECO Portal, NOBB Miljødata, Klimakompasset; reference: BC Sustainability |

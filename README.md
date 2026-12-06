@@ -43,6 +43,15 @@ python3 scripts/build.py
 
 Python 3.9+ uden eksterne pakker. Felter i en datafil: `nr`, `tab` (Teams, Outlook, Planlægning, Loop & OneNote eller Copilot), `title`, `teaser`, `sources` (datoer for de nyhedsbreve, siden bygger på), `lead`, `rule` (tommelfingerregel og spørgsmålsboks) og de valgfrie felter `duo`, `table`, `lists`, `bonus` og `print_zoom` (hvis siden fylder mere end én A4-side ved udskrift).
 
+## Udgivelse på sites
+
+Samme data vises også som HTML-sider på begge sites:
+
+- **vibrantcolor.dev/m365/** i Limfjord (repo `vibrantcolor-site`)
+- **hinnerup.info/m365/** i Harrevig (repo `hinnerup-site`)
+
+Begge sites læser en kopi af `data/NN-*.json` i `src/data/m365/`. En daglig planlagt opgave tjekker Lea Davids nyhedsbrev, laver eller udvider en side her og opretter PR'er på de to sites. PR'erne merges manuelt.
+
 ## Deling
 
 Slå GitHub Pages til (Settings → Pages → Deploy from branch → `main` / root), så har hver side sit eget link, der kan deles. Bemærk, at en Pages-side som udgangspunkt er offentlig, også selv om repoet er privat (undtagen med Enterprise Cloud). Alternativt kan siderne gemmes som PDF fra browseren (Ctrl+P), så kommer hver side ud på én A4-side.
