@@ -40,8 +40,10 @@ Hvert kort viser ISV'en og ISV'ens land som en ISO-landekode på to bogstaver (f
 | 18 | BI & rapportering | `index.html#bi` | TARGIT, Jet Reports, Datawareness BI Endpoints, navida BC 2 Fabric; reference: Power BI-apps i BC |
 | 19 | Stamdata & kreditinfo | `index.html#stamdata` | Proff Pro, KUMAVISION Credit-Check (Creditsafe), Telos Team D&B Integration, Allianz Trade for BC |
 | 20 | Udlejning & rental | `index.html#udlejning` | Abakion Rental Management, EQM 365 Rental, ODT Rentals, Suite Engine RPM, Essential Rental |
+| 21 | Noter & kommentarer | `index.html#noter` | Hougaard Magic Notes, Clever Comments, Pop-Up Notes, iDynamics Internal Notes, Apportunix Convenient Comments, Rand Group Easy Comments |
+| 22 | Indsæt & hurtig indtastning | `index.html#indsaet` | Hougaard Magic Paste, Ignite 365 Magic Import, Theta Excel Importer; reference: Standard BC + Copilot Autofill |
 
-Serierne er grupperet i menuen: Drift & lager (01, 04, 06, 10), Økonomi (02, 03, 05, 07, 08, 16), Salg & kanaler (09), Interface & UX (11–15), Projekt & service (17, 20) og Data & indsigt (18, 19). En serie har feltet `group`, som styrer grupperingen.
+Serierne er grupperet i menuen: Drift & lager (01, 04, 06, 10), Økonomi (02, 03, 05, 07, 08, 16), Salg & kanaler (09), Interface & UX (11–15, 21, 22), Projekt & service (17, 20) og Data & indsigt (18, 19). En serie har feltet `group`, som styrer grupperingen.
 
 ## Scorer
 
