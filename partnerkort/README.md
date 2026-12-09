@@ -44,7 +44,7 @@ Hvert kort viser ISV'en og ISV'ens land som en ISO-landekode på to bogstaver (f
 | 22 | Indsæt & hurtig indtastning | `index.html#indsaet` | Hougaard Magic Paste, Ignite 365 Magic Import, Theta Excel Importer; reference: Standard BC + Copilot Autofill |
 | 24 | Kreditorbilag – varelinjer & varematch | `index.html#kreditorlinjer` | Continia Document Capture, ExFlow AP, Medius Spend Management, Compello PROCESS; reference: E-Documents + Copilot-match |
 | 25 | Varedata – kilder og berigelse | `index.html#varedata` | Macali Icecat, Icecat (API), Verified by GS1 & GDSN, Branchekataloget, NOBB, RSK-databasen, Rakennustieto, Abakion Master Data Management |
-| 26 | ESG-data til grønt regnskab | `index.html#esgdata` | Rejoose Connector, Climatiq, International EPD System, ECO Portal, NOBB Miljødata, Klimakompasset; reference: BC Sustainability |
+| 26 | ESG-data til grønt regnskab | `index.html#esgdata` | Rejoose Connector, Climatiq, International EPD System, ECO Portal, NOBB Miljødata, Klimakompasset, North ESG; reference: BC Sustainability |
 
 Serierne er grupperet i menuen: Drift & lager (01, 04, 06, 10), Økonomi (02, 03, 05, 07, 08, 16, 24), Salg & kanaler (09), Interface & UX (11–15, 21, 22), Projekt & service (17, 20) og Data & indsigt (18, 19, 25, 26). En serie har feltet `group`, som styrer grupperingen.
 
@@ -80,3 +80,8 @@ Citater må kun bruges med eksplicit tilladelse fra eksperten.
 - Numrene 21–23 er brugt i separate forhåndsvisninger (telemetri m.fl.) og er derfor sprunget over her.
 - Serie 25 og 26 indeholder også datakilder med API, der ikke er BC-apps. Kategorien *Vej ind i BC* viser, om der skal bygges en integration.
 - Basisscorerne bygger kun på offentligt materiale (AppSource, leverandørernes dokumentation) pr. 1. december 2026.
+
+## North ESG i serie 26 (9. dec. 2026)
+
+- North ESG er en dansk rapporteringsplatform (VS-rapport og CO2-regnskab) med integration til BC. Den er med i serie 26, selvom den mere er et rapportværktøj end en datakilde.
+- Basisscoren bygger på northesg.dk og TEKNIQ's medlemsside pr. 9. december 2026. Priser og modulernes indhold (emballage, PCF) er ikke afprøvet.
