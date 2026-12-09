@@ -885,7 +885,11 @@
         {id:'kkp26', name:'Klimakompasset', vendor:'Erhvervsstyrelsen', isv:'Erhvervsstyrelsen', cc:'DK', tags:['🇩🇰 Gratis','Scope 1–3'],
          desc:'Gratis webbaseret CO2-beregner fra Erhvervsstyrelsen og Energistyrelsen til scope 1, 2 og 3, med mange emissionsfaktorer. Login med MitID.',
          s:{vare:2,spend:7,api:1,nord:10,bc:2,rev:6},
-         up:'Gratis, dansk og kendt af revisorer og DI’s Klimaklar.', dn:'Intet API; tal fra BC skal tastes eller indlæses manuelt.'}
+         up:'Gratis, dansk og kendt af revisorer og DI’s Klimaklar.', dn:'Intet API; tal fra BC skal tastes eller indlæses manuelt.'},
+        {id:'nesg26', name:'North ESG', vendor:'North ESG ApS', isv:'North ESG', cc:'DK', tags:['🇩🇰 Dansk','VS-rapport'],
+         desc:'Dansk platform, der henter tal fra bl.a. BC-bogføringen og laver CO2-regnskab (scope 1–3) og en færdig ESG-rapport i VS-format til kunder, banker og revisorer. Moduler til emballage og PCF samt AI-assistenten ESGILD. Gratis prøvebruger.',
+         s:{vare:4,spend:7,api:5,nord:10,bc:7,rev:7},
+         up:'Fra BC-bogføring til færdig VS-rapport i ét værktøj.', dn:'Rapportværktøj frem for datakilde; API og egne faktorer kun i den største pakke.'}
       ]
     },
     'noter': {
