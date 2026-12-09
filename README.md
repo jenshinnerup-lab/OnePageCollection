@@ -18,6 +18,7 @@ Indholdet bygger på Lea Davids nyhedsbrev ([m365coaching.com](https://m365coach
 | 7 | [`07-kalender-og-tid.html`](07-kalender-og-tid.html) | Kalenderblokering, To Do-gentagelser og Planner |
 | 8 | [`08-loop-eller-onenote.html`](08-loop-eller-onenote.html) | Loop eller OneNote, hvem der ejer komponenten, og gendannelse |
 | 9 | [`09-copilot-i-teams-moder.html`](09-copilot-i-teams-moder.html) | Copilot-referater og transskriptkvalitet |
+| 10 | [`10-loop-opgaveliste.html`](10-loop-opgaveliste.html) | Loop-opgavelister, der sender mødeaftaler til To Do og Planner |
 
 ## Andre samlinger
 

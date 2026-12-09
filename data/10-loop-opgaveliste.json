@@ -1,0 +1,58 @@
+{
+  "nr": 10,
+  "tab": "Loop & OneNote",
+  "title": "Fra mødenoter til rigtige opgaver",
+  "teaser": "En Loop-opgaveliste sender aftalerne fra mødet direkte til den enkeltes To Do og til Planner.",
+  "sources": ["2026-12-09"],
+  "lead": "I skriver noter sammen på en Loop-side, og ved mødets slutning står der ni aftaler med navne ud for. Bagefter skriver nogen dem alle sammen ind i Planner igen. <b>Det andet trin er unødvendigt</b>: Brug en Loop-<b>opgaveliste</b> i stedet for almindelig tekst, så havner opgaverne hos den, der skal løse dem.",
+  "rule": {
+    "title": "Står der et navn på linjen,<br>så hører den til i en opgaveliste.",
+    "sub": "Tekst og afkrydsningsbokse bliver på siden. En tildelt række i en opgaveliste rejser videre til modtagerens egen app.",
+    "bullets": [
+      "<b>Tekst i noterne glemmes,</b> når fanen lukkes. Ingen åbner siden igen før næste møde, og så er fristen ofte overskredet.",
+      "<b>En almindelig tjekliste hjælper ikke.</b> Den bliver, hvor du satte den.",
+      "<b>En tildelt række</b> dukker op under <i>Assigned to me</i> i modtagerens To Do, uden at personen skal åbne Loop-siden.",
+      "<b>Det kræver ikke ekstra arbejde:</b> Du skriver det samme under mødet. Forskellen ligger i, hvad der sker bagefter."
+    ],
+    "ask": {
+      "label": "Inden mødet slutter",
+      "big": "1",
+      "unit": "ejer pr. række",
+      "q": "Har hver aftale en ansvarlig, en frist og et klart indhold?",
+      "routes": [
+        {"if": "Rækken har intet navn", "then": "Når ingen"},
+        {"if": "Navn er sat på under mødet", "then": "Lander i To Do", "yes": true},
+        {"if": "Datoer mangler", "then": "Sæt dem i Planner"}
+      ]
+    }
+  },
+  "duo": [
+    {"icon": "doc", "title": "Tekst = en note på siden", "text": "Linjen “Marco sender tilbuddet fredag” bliver på Loop-siden. Ingen får besked, og det er dig, der må rykke for den."},
+    {"icon": "check", "title": "Opgaveliste = en opgave hos ejeren", "text": "Rækken får ansvarlig, frist og bucket. Den vises i ejerens To Do og kan åbnes som en plan i Planner."}
+  ],
+  "table": {
+    "title": "Sådan gør du i Loop",
+    "sub": "Det tager under et minut at sætte op, og det kan gøres før mødet.",
+    "cols": ["Trin", "Hvad du gør", "Hvad der sker"],
+    "rows": [
+      ["Indsæt listen", "Skriv <span class=\"mono\">/</span> på Loop-siden og vælg <i>Task list</i>", "Du får en lille tabel med kolonner til opgave, ansvarlig, frist og bucket. Kun opgavenavnet er påkrævet"],
+      ["Tildel", "Klik i feltet for ansvarlig og skriv personens navn", "Opgaven vises under <i>Assigned to me</i> i personens To Do <span class=\"tag ok\">automatisk</span>"],
+      ["Find knappen", "Øverst til højre på listen sidder <i>Task apps</i>", "Knappen er grå, indtil der er mindst én opgave. Derefter kan den åbnes"],
+      ["Åbn i Planner", "<i>Task apps → Open in Planner</i>", "Loop opretter en plan bag listen. Nye opgaver, navne og datoer synkroniseres begge veje <span class=\"tag ok\">to-vejs</span>"]
+    ]
+  },
+  "lists": [
+    {"title": "Til dit næste møde", "sub": "Fire vaner, der sparer dobbeltarbejdet", "mark": "n", "items": [
+      "<b>Tag noterne i Loop,</b> hvis I ikke allerede gør det.",
+      "<b>Læg opgavelisten ind på dagsordenssiden før mødet,</b> gerne øverst, så ingen overser den.",
+      "<b>Tildel hver række, mens alle stadig er med,</b> og aftal frist og omfang med det samme.",
+      "<b>Åbn <i>Task apps</i> én gang til sidst</b> og sæt de manglende datoer samlet i Planner."
+    ]},
+    {"title": "Det løser det ikke", "sub": "Det skal du stadig selv sørge for", "mark": "x", "items": [
+      "<b>En række uden ansvarlig</b> når ikke frem til nogen. Den er bare tekst i en tabel.",
+      "<b>Aftaler i løbende tekst</b> bliver ikke til opgaver af sig selv. De skal stå i opgavelisten.",
+      "<b>Uklare aftaler</b> bliver ikke klarere af at ligge i To Do. Ejer, frist og indhold skal aftales i mødet.",
+      "<b>Se også side 8:</b> Hvor Loop-siden er oprettet, afgør, hvem der ejer den."
+    ]}
+  ]
+}
